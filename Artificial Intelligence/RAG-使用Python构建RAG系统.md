@@ -1,3 +1,5 @@
+# 使用Python构建RAG系统
+
 在这期 [马克的技术工作坊](https://www.youtube.com/@%E9%A9%AC%E5%85%8B%E7%9A%84%E6%8A%80%E6%9C%AF%E5%B7%A5%E4%BD%9C%E5%9D%8A) 的视频（[使用Python构建RAG系统 —— 用代码还原 RAG系统的每个细节](http://www.youtube.com/watch?v=D8mqIMeZ4fQ)）中，作者用 Python + Jupyter Notebook 从零还原了 RAG（检索增强生成）系统的完整流程，并附带了仓库代码说明 [[00:00](https://www.youtube.com/watch?v=D8mqIMeZ4fQ&t=0)] [[01:41](https://www.youtube.com/watch?v=D8mqIMeZ4fQ&t=101)]。
 
 ### 核心流程回顾
